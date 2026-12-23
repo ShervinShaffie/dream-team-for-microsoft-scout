@@ -2,6 +2,8 @@
 
 Your own team of eight AI digital employees, running locally on Microsoft Scout.
 
+![The Daily Flow team dashboard showing eight AI employees, each with a role and a status](images/daily-flow-team.jpg)
+
 Version 4.3.1. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 Read the story behind it in **[I Gave Myself a Staff of 8 AI Employees To Run My Workday](https://cosi.pro/i-gave-myself-a-staff-of-8-ai-employees-to-run-my-workday)** on Collaboration Simplified.
